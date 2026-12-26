@@ -7,18 +7,9 @@ A better alternative to matrix.to
 - The css is more appropriate
 - I don't like matrix.to
 
-# Badges?
+## Contact
 
-[![#main:feds.farm](https://escape.feds.farm/feds.png)](https://escape.feds.farm/#main:feds.farm)
-
-<a href="https://escape.feds.farm/#main:feds.farm" rel="noopener" target="_blank"><img src="https://escape.feds.farm/normal.svg" alt="#main:feds.farm"></a>
-
-```
-[![#main:feds.farm](https://escape.feds.farm/feds.png)](https://escape.feds.farm/#main:feds.farm)
-```
-```
-<a href="https://escape.feds.farm/#main:feds.farm" rel="noopener" target="_blank"><img src="https://escape.feds.farm/normal.svg" alt="Chat on Matrix"></a>
-```
+Check [feds.farm](https://feds.farm/)
 
 # How to host it?
 Lol

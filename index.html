@@ -308,8 +308,6 @@ function renderHome(){
     </div>
     <div class="input-error" id="input-err"></div>
     <div class="examples">
-      <button class="ex-chip mono" onclick="setInput('#main:feds.farm')">#main:feds.farm</button>
-      <button class="ex-chip mono" onclick="setInput('@root:feds.farm')">@root:feds.farm</button>
       <button class="ex-chip mono" onclick="setInput('#matrix:matrix.org')">#matrix:matrix.org</button>
     </div>
     <div id="home-preview" class="home-preview"></div>
@@ -367,7 +365,7 @@ function setErr(msg){ const e=document.getElementById('input-err'); if(e) e.text
 async function renderInvite(id){
   const type=classify(id);
   document.title=`${id} — escape.feds.farm`;
-  // For #aliases the sigil doubles as the URL hash separator: /#main:feds.farm
+  // For #aliases the sigil doubles as the URL hash separator: /#room:server.tld
   const shareUrl=`${MY_DOMAIN}/${id[0]==='#'?id:'#'+id}`;
   _pid=id;_ptype=type;
 
